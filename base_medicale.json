@@ -1,0 +1,72 @@
+[
+  {
+    "id": "malaria-001",
+    "nom": "Paludisme",
+    "synonymes_symptomes": ["fièvre", "fievre", "chaud", "frissons", "maux de tête", "fatigue", "sueurs"],
+    "action": "Effectuer un test TDR. Si positif, administrer CTA.",
+    "urgence": "Haute"
+  },
+  {
+    "id": "diarrhee-002",
+    "nom": "Déshydratation liée à la diarrhée",
+    "synonymes_symptomes": ["ventre", "diarrhée", "diarrhee", "selles", "soif", "fatigue", "vomissements"],
+    "action": "Donner des SRO (Sels de Réhydratation Orale).",
+    "urgence": "Moyenne"
+  },
+  {
+    "id": "pneumonie-003",
+    "nom": "Pneumonie",
+    "synonymes_symptomes": ["toux", "respiration", "souffle", "poitrine", "fièvre", "fievre"],
+    "action": "Référer au centre de santé. Administrer amoxicilline si disponible.",
+    "urgence": "Haute"
+  },
+  {
+    "id": "malnutrition-004",
+    "nom": "Malnutrition aiguë",
+    "synonymes_symptomes": ["maigre", "poids", "bras", "gonflement", "chevilles", "faiblesse"],
+    "action": "Mesurer le périmètre brachial. Référer si rouge ou jaune.",
+    "urgence": "Haute"
+  },
+  {
+    "id": "tuberculose-005",
+    "nom": "Tuberculose",
+    "synonymes_symptomes": ["toux", "sang", "nuit", "sueurs", "poids", "fatigue", "fièvre"],
+    "action": "Référer immédiatement au centre de santé pour test.",
+    "urgence": "Haute"
+  },
+  {
+    "id": "meningite-006",
+    "nom": "Méningite",
+    "synonymes_symptomes": ["nuque", "tête", "lumière", "vomissement", "fièvre", "convulsion"],
+    "action": "Référer en urgence à l'hôpital immédiatement.",
+    "urgence": "Urgence"
+  },
+  {
+    "id": "rougeole-007",
+    "nom": "Rougeole",
+    "synonymes_symptomes": ["taches", "rougeur", "peau", "yeux", "fièvre", "toux", "bouche"],
+    "action": "Isoler l'enfant. Donner vitamine A. Référer si grave.",
+    "urgence": "Haute"
+  },
+  {
+    "id": "typhoide-008",
+    "nom": "Typhoïde",
+    "synonymes_symptomes": ["fièvre", "ventre", "constipation", "diarrhée", "fatigue", "rose"],
+    "action": "Référer au centre de santé pour antibiothérapie.",
+    "urgence": "Moyenne"
+  },
+  {
+    "id": "cholera-009",
+    "nom": "Choléra",
+    "synonymes_symptomes": ["diarrhée", "vomissements", "soif", "déshydratation", "crampes", "ventre"],
+    "action": "Réhydratation urgente par SRO. Référer immédiatement.",
+    "urgence": "Urgence"
+  },
+  {
+    "id": "paludisme-grave-010",
+    "nom": "Paludisme grave",
+    "synonymes_symptomes": ["convulsion", "inconscience", "fièvre", "vomissements", "anémie", "coma"],
+    "action": "Référer immédiatement à l'hôpital. Artésunate injectable.",
+    "urgence": "Urgence"
+  }
+]
